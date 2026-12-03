@@ -1,0 +1,14 @@
+﻿Progisp 1.72/
+Listings/
+Objects/
+*.uvgui.*
+*.pdsbak
+*.workspace
+*.rar
+*.pdf
+*.pptx
+*.docx
+*.doc
+~$*
+.DS_Store
+Thumbs.db
